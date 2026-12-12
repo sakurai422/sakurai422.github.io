@@ -1,0 +1,35 @@
+[
+  {
+    "id": "doom-sed",
+    "year": 2026,
+    "language": "en",
+    "title": "DOOM-SED: Downstream-Oriented Open-Vocabulary Model for Sound Event Detection",
+    "authors": [
+      "Shun Sakurai",
+      "Yudai Kandori",
+      "Yoshiaki Bando",
+      "Keisuke Imoto",
+      "Masaki Onishi"
+    ],
+    "citation": [
+      "Detection and Classification of Acoustic Scenes and Events (DCASE) Workshop, pp. 245-249, 2026."
+    ],
+    "award_ids": [
+      "dcase-2026-best-paper"
+    ]
+  },
+  {
+    "id": "ai4ts-2024",
+    "year": 2024,
+    "language": "en",
+    "title": "Temporal Dependency Analysis in Vehicle Instantaneous Energy Consumption Estimation Using Attention Weight",
+    "authors": [
+      "Shun Sakurai",
+      "Ryo Nishida",
+      "Masaki Onishi"
+    ],
+    "citation": [
+      "AAAI Workshop on AI for Time Series Analysis: Theory, Algorithms, and Applications (AI4TS@AAAI'24), 2024."
+    ]
+  }
+]

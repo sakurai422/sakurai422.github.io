@@ -1,0 +1,86 @@
+[
+  {
+    "id": "dcase-2026-best-paper",
+    "year": 2026,
+    "title": {
+      "en": "DCASE 2026 Workshop Best Paper Award",
+      "ja": "DCASE 2026 Workshop Best Paper Award"
+    },
+    "detail": {
+      "en": "DOOM-SED: Downstream-Oriented Open-Vocabulary Model for Sound Event Detection",
+      "ja": "DOOM-SED: Downstream-Oriented Open-Vocabulary Model for Sound Event Detection"
+    },
+    "publication_label": {
+      "en": "Best Paper Award",
+      "ja": "最優秀論文賞"
+    }
+  },
+  {
+    "id": "dcase-2026-judges-award",
+    "year": 2026,
+    "title": {
+      "en": "DCASE 2026 Challenge Task 4 Judge’s Award",
+      "ja": "DCASE 2026 Challenge Task 4 Judge’s Award"
+    },
+    "detail": {
+      "en": "Team award · Bando_AIST_task4",
+      "ja": "チーム受賞・Bando_AIST_task4"
+    },
+    "publication_label": {
+      "en": "Judge’s Award",
+      "ja": "Judge’s Award"
+    }
+  },
+  {
+    "id": "dcase-2026-first-place",
+    "year": 2026,
+    "title": {
+      "en": "1st place, DCASE 2026 Challenge Task 4",
+      "ja": "DCASE 2026 Challenge Task 4 第1位"
+    },
+    "detail": {
+      "en": "Team result (1st among 10 teams)",
+      "ja": "チーム成績（10チーム中1位）"
+    },
+    "publication_label": {
+      "en": "1st place among 10 teams",
+      "ja": "10チーム中1位"
+    }
+  },
+  {
+    "id": "asj-2026-student-award",
+    "year": 2026,
+    "title": {
+      "en": "32nd Student Excellent Presentation Award, Acoustical Society of Japan",
+      "ja": "日本音響学会 第32回 学生優秀発表賞"
+    },
+    "detail": {
+      "en": "半自動アノテーションに基づく汎用視聴覚音響イベント物体定位・検出",
+      "ja": "半自動アノテーションに基づく汎用視聴覚音響イベント物体定位・検出"
+    }
+  },
+  {
+    "id": "fit-2024-young-researcher",
+    "year": 2024,
+    "title": {
+      "en": "FIT Young Researcher Award",
+      "ja": "FITヤングリサーチャー賞"
+    },
+    "detail": {
+      "en": "大規模イベントにおける疑似観測データを用いた観測データ量の十分性評価",
+      "ja": "大規模イベントにおける疑似観測データを用いた観測データ量の十分性評価"
+    }
+  },
+  {
+    "id": "fit-2024-encouragement",
+    "year": 2024,
+    "title": {
+      "en": "FIT Encouragement Award",
+      "ja": "FIT奨励賞"
+    },
+    "detail": {
+      "en": "大規模イベントにおける疑似観測データを用いた観測データ量の十分性評価",
+      "ja": "大規模イベントにおける疑似観測データを用いた観測データ量の十分性評価"
+    }
+  }
+]

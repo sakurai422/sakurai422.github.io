@@ -1,0 +1,53 @@
+[
+  {
+    "id": "dcase2026-s5",
+    "year": 2026,
+    "language": "en",
+    "title": "End-to-End Iterative S5 System Based on TF-Locoformer and ATST-Frame",
+    "authors": [
+      "Yoshiaki Bando",
+      "Shun Sakurai",
+      "Yuto Nozaki",
+      "Keisuke Imoto",
+      "Masaki Onishi"
+    ],
+    "citation": [
+      "Technical report, DCASE 2026 Challenge Task 4, 2026."
+    ],
+    "co_first_authors": [
+      "Yoshiaki Bando",
+      "Shun Sakurai",
+      "Yuto Nozaki"
+    ],
+    "award_ids": [
+      "dcase-2026-first-place",
+      "dcase-2026-judges-award"
+    ]
+  },
+  {
+    "id": "dcase2025-s5",
+    "year": 2025,
+    "language": "en",
+    "title": "A Hybrid S5 System Based on Neural Blind Source Separation",
+    "authors": [
+      "Yuto Nozaki",
+      "Shun Sakurai",
+      "Yoshiaki Bando",
+      "Kohei Saijo",
+      "Keisuke Imoto",
+      "Masaki Onishi"
+    ],
+    "citation": [
+      "Technical report, DCASE 2025 Challenge Task 4, 2025."
+    ],
+    "co_first_authors": [
+      "Yuto Nozaki",
+      "Shun Sakurai",
+      "Yoshiaki Bando"
+    ],
+    "distinction": {
+      "en": "5th place among 8 teams",
+      "ja": "8チーム中5位"
+    }
+  }
+]

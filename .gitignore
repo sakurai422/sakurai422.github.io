@@ -1,0 +1,14 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Python caches and local files
+__pycache__/
+.ruff_cache/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+
+# LaTeX intermediate build files (the final PDF in assets/pdfs is tracked)
+/cv/build/

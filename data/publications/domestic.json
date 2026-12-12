@@ -1,0 +1,196 @@
+[
+  {
+    "id": "ea2026-33",
+    "year": 2026,
+    "language": "ja",
+    "title": "下流タスク指向のオープン語彙音響イベント検出モデルの構築",
+    "authors": [
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "電子情報通信学会 応用音響研究会, EA2026-33, vol. 126, no. 218, pp. 1-4, 2026."
+    ]
+  },
+  {
+    "id": "asj-2026-autumn",
+    "year": 2026,
+    "language": "ja",
+    "title": "意味的集合演算構造を保持する音響埋め込み空間を用いた音響イベント検出",
+    "authors": [
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "日本音響学会 2026年秋季研究発表会, 2026."
+    ]
+  },
+  {
+    "id": "robomech-2026",
+    "year": 2026,
+    "language": "ja",
+    "title": "意味的埋め込み空間の集合演算構造を保持する音響基盤モデルの構築",
+    "authors": [
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "ロボティクス・メカトロニクス講演会, 2A2-V05, 2026."
+    ]
+  },
+  {
+    "id": "asj-2026-spring",
+    "year": 2026,
+    "language": "ja",
+    "title": "半自動アノテーションに基づく汎用視聴覚音響イベント物体定位・検出",
+    "authors": [
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "日本音響学会 2026年春季研究発表会, pp. 187-188, 2026."
+    ],
+    "award_ids": [
+      "asj-2026-student-award"
+    ]
+  },
+  {
+    "id": "sp2025-16",
+    "year": 2025,
+    "language": "ja",
+    "title": "オープンドメイン視聴覚データセットの構築と汎用視聴覚音響イベント物体検出への応用",
+    "authors": [
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "音学シンポジウム2025, SP2025-16, pp. 84-88, 2025."
+    ]
+  },
+  {
+    "id": "ea2024-50",
+    "year": 2024,
+    "language": "ja",
+    "title": "大規模Webデータを用いたロボットのための視聴覚音源定位システム",
+    "authors": [
+      "櫻井 舜",
+      "坂東 宜昭",
+      "佐々木 洋子",
+      "大西 正輝"
+    ],
+    "citation": [
+      "電子情報通信学会 応用音響研究会, EA2024-50, pp. 40-44; 日本音響学会 聴覚研究会資料, vol. 54, no. 6, pp. 551-555, 2024."
+    ]
+  },
+  {
+    "id": "fit2024-m009",
+    "year": 2024,
+    "language": "ja",
+    "title": "大規模イベントにおける疑似観測データを用いた観測データ量の十分性評価",
+    "authors": [
+      "櫻井 舜",
+      "重中 秀介",
+      "山下 倫央",
+      "大西 正輝"
+    ],
+    "citation": [
+      "第23回情報科学技術フォーラム (FIT2024), M-009, pp. 219-222, 2024."
+    ],
+    "award_ids": [
+      "fit-2024-encouragement",
+      "fit-2024-young-researcher"
+    ],
+    "award_separator": {
+      "en": " / ",
+      "ja": "・"
+    }
+  },
+  {
+    "id": "its2023",
+    "year": 2023,
+    "language": "ja",
+    "title": "Attention機構を用いた車両のエネルギー消費量推定における時系列的依存関係の可視化",
+    "authors": [
+      "櫻井 舜",
+      "西田 遼",
+      "大西 正輝"
+    ],
+    "citation": [
+      "第21回ITSシンポジウム2023, 2023."
+    ]
+  },
+  {
+    "id": "asj-2026-spring-seld",
+    "year": 2026,
+    "language": "ja",
+    "title": "深層ブラインド音源分離に基づく音響イベント定位・検出・分離",
+    "authors": [
+      "坂東 宜昭",
+      "野崎 雄斗",
+      "櫻井 舜",
+      "西城 耕平",
+      "井本 桂右"
+    ],
+    "citation": [
+      "日本音響学会 2026年春季研究発表会, pp. 193-194, 2026."
+    ]
+  },
+  {
+    "id": "asj-2026-spring-sed",
+    "year": 2026,
+    "language": "ja",
+    "title": "イベント中心のシーン理解のための音響イベント検出 Transformerの再考",
+    "authors": [
+      "朴 潤花",
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "日本音響学会 2026年春季研究発表会, pp. 195-196, 2026."
+    ]
+  },
+  {
+    "id": "sbss-2025",
+    "year": 2025,
+    "language": "en",
+    "title": "SBSS: A research toolkit for scalable blind source separation",
+    "authors": [
+      "Yoshiaki Bando",
+      "Yuto Nozaki",
+      "Shun Sakurai",
+      "Masaki Onishi"
+    ],
+    "citation": [
+      "Sixth Joint Meeting of the ASA and ASJ, Honolulu, 1pSP5 (invited), 2025.",
+      "J. Acoust. Soc. Am., vol. 158, no. 4 Supplement, A82, 2025 (meeting abstract)."
+    ]
+  },
+  {
+    "id": "sp2025-13",
+    "year": 2025,
+    "language": "ja",
+    "title": "音響・テキストマルチモーダル学習に基づくプロンプト可能な音響イベント検出",
+    "authors": [
+      "神取 雄大",
+      "櫻井 舜",
+      "坂東 宜昭",
+      "井本 桂右",
+      "大西 正輝"
+    ],
+    "citation": [
+      "音学シンポジウム2025, SP2025-13, pp. 69-72, 2025."
+    ]
+  }
+]

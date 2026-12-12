@@ -1,0 +1,20 @@
+[workspace]
+channels = ["conda-forge"]
+name = "sakurai422.github.io"
+platforms = ["linux-64"]
+version = "0.1.0"
+exclude-newer = "14d"
+
+[tasks]
+build-cv = "bash cv/build.sh"
+serve = "python3 -m http.server 8000 --bind 127.0.0.1"
+lint = "ruff check ."
+format = "ruff format ."
+format-check = "ruff format --check ."
+install-hooks = "pre-commit install"
+check = "pre-commit run --all-files"
+
+[dependencies]
+python = "3.12.*"
+ruff = "*"
+pre-commit = "*"
